@@ -3,8 +3,9 @@
   "palette": "Default (XMD)",
   "size": 2,
   "transparency": 0,
-  "chcp": "866",
+  "chcp": "",
   "hide_console": true,
-  "startup_dir": "C:\\",
-  "debug": false
+  "startup_dir": "C:\\XSH CLI Terminal",
+  "debug": true,
+  "cursor_directory_navigation": false
 }

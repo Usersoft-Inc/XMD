@@ -1,0 +1,685 @@
+2026-11-13 23:48:39,207 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-13 23:48:39,540 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-13 23:48:39,735 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261113-234839-698579-18708.txt
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+AssertionError
+
+2026-11-13 23:48:57,353 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-13 23:48:57,528 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-13 23:48:57,594 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-13 23:48:57,643 INFO action=explorer.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp6ufzw7tu"}
+2026-11-13 23:50:09,141 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-13 23:50:09,241 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-13 23:50:09,267 INFO action=command details={"command": "explorer", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-13 23:50:09,268 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-13 23:50:09,280 INFO action=explorer.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpwi_lj59d"}
+2026-11-13 23:50:09,313 CRITICAL crash source=smoke test report=C:\Users\Candy\AppData\Local\Temp\tmps0aklwd7\crash-20261113-235009-286133-13692.txt
+Traceback (most recent call last):
+  File "<stdin>", line 18, in <module>
+RuntimeError: synthetic crash
+
+2026-11-13 23:50:09,806 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-13 23:50:09,855 INFO action=command details={"command": "unlistedcommand", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-13 23:50:09,856 ERROR action=command.error details={"command": "unlistedcommand", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: unlistedcommand"}
+2026-11-13 23:52:46,918 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-13 23:52:47,013 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-13 23:52:47,160 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261113-235247-131307-2612.txt
+Traceback (most recent call last):
+  File "<stdin>", line 12, in <module>
+AssertionError
+
+2026-11-13 23:52:54,355 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-13 23:52:54,482 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-13 23:52:54,608 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:06:40,370 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:06:40,525 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:06:50,028 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:07:11,653 INFO action=command details={"command": "about", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:07:21,167 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:07:27,951 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:07:27,952 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:07:33,087 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:07:36,718 INFO action=command details={"command": "explorer", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:07:36,719 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:07:43,742 INFO action=explorer.preview details={"path": "C:\\XSH CLI Terminal\\main.py"}
+2026-11-14 00:07:45,931 INFO action=explorer.preview details={"path": "C:\\XSH CLI Terminal\\main.py"}
+2026-11-14 00:07:50,632 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-14 00:07:50,632 INFO action=explorer.navigate details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-14 00:07:51,856 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal\\data\\xmd"}
+2026-11-14 00:07:51,856 INFO action=explorer.navigate details={"path": "C:\\XSH CLI Terminal\\data\\xmd"}
+2026-11-14 00:07:53,893 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal\\data\\xmd\\logs"}
+2026-11-14 00:07:53,893 INFO action=explorer.navigate details={"path": "C:\\XSH CLI Terminal\\data\\xmd\\logs"}
+2026-11-14 00:07:54,797 INFO action=explorer.open details={"path": "C:\\XSH CLI Terminal\\data\\xmd\\logs\\actions.log"}
+2026-11-14 00:08:43,243 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal\\data\\xmd\\logs"}
+2026-11-14 00:08:50,490 INFO action=command details={"command": "чьв", "cwd": "C:\\XSH CLI Terminal\\data\\xmd\\logs"}
+2026-11-14 00:08:50,490 ERROR action=command.error details={"command": "чьв", "cwd": "C:\\XSH CLI Terminal\\data\\xmd\\logs", "message": "xsh: unknown command: чьв"}
+2026-11-14 00:08:51,680 INFO action=command details={"command": "x,d", "cwd": "C:\\XSH CLI Terminal\\data\\xmd\\logs"}
+2026-11-14 00:08:51,680 ERROR action=command.error details={"command": "x,d", "cwd": "C:\\XSH CLI Terminal\\data\\xmd\\logs", "message": "xsh: unknown command: x,d"}
+2026-11-14 00:08:55,307 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal\\data\\xmd\\logs"}
+2026-11-14 00:08:55,320 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal\\data\\xmd\\logs"}
+2026-11-14 00:09:00,029 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal\\data\\xmd"}
+2026-11-14 00:09:00,030 INFO action=explorer.navigate details={"path": "C:\\XSH CLI Terminal\\data\\xmd"}
+2026-11-14 00:09:00,760 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-14 00:09:00,760 INFO action=explorer.navigate details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-14 00:09:01,444 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:09:01,444 INFO action=explorer.navigate details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:09:02,568 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal\\cache"}
+2026-11-14 00:09:02,568 INFO action=explorer.navigate details={"path": "C:\\XSH CLI Terminal\\cache"}
+2026-11-14 00:09:31,865 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal\\cache"}
+2026-11-14 00:09:34,865 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal\\cache"}
+2026-11-14 00:10:04,077 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:10:04,271 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:10:09,643 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:10:09,644 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:10:29,451 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:10:30,261 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:10:37,158 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:10:37,304 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:10:39,725 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:10:39,726 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:12:17,093 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:17:43,868 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:17:44,054 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:17:49,772 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:17:54,238 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:17:54,239 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:18:05,984 INFO action=explorer.save details={"bytes": 49153, "path": "C:\\XSH CLI Terminal\\main.py"}
+2026-11-14 00:18:15,616 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:18:35,202 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:18:59,204 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:08,226 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:19:08,372 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:09,991 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:09,992 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:14,268 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:29,383 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:38,037 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:43,992 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:43,993 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:47,833 INFO action=explorer.open details={"path": "C:\\XSH CLI Terminal\\main.py"}
+2026-11-14 00:19:48,584 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:19:48,802 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:50,184 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:19:57,775 INFO action=explorer.rename details={"source": "C:\\XSH CLI Terminal\\main.py", "target": "C:\\XSH CLI Terminal\\xmd.py"}
+2026-11-14 00:20:16,111 INFO action=explorer.preview details={"path": "C:\\XSH CLI Terminal\\xmd.py"}
+2026-11-14 00:20:18,047 INFO action=explorer.preview details={"path": "C:\\XSH CLI Terminal\\xmd_diagnostics.py"}
+2026-11-14 00:20:22,539 INFO action=explorer.preview details={"path": "C:\\XSH CLI Terminal\\xmd_diagnostics.py"}
+2026-11-14 00:20:22,982 INFO action=explorer.preview details={"path": "C:\\XSH CLI Terminal\\xmd_diagnostics.py"}
+2026-11-14 00:20:44,463 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:20:54,817 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:21:01,127 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:21:11,292 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:21:11,293 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:21:23,896 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:21:31,281 INFO action=command details={"command": "__pycache__\\", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:21:31,281 ERROR action=command.error details={"command": "__pycache__\\", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: __pycache__\\"}
+2026-11-14 00:21:34,623 INFO action=command details={"command": "__pycache__\\ -cd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:21:34,624 ERROR action=command.error details={"command": "__pycache__\\ -cd", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: __pycache__\\"}
+2026-11-14 00:21:37,003 INFO action=command details={"command": "cd __pycache__\\", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:21:38,890 INFO action=command details={"command": "back", "cwd": "C:\\XSH CLI Terminal\\__pycache__"}
+2026-11-14 00:21:41,710 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:22:17,075 INFO action=command details={"command": "add /f 1.txt", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:22:23,286 INFO action=command details={"command": "1.txt -set", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:22:23,286 ERROR action=command.error details={"command": "1.txt -set", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: 1.txt"}
+2026-11-14 00:22:34,738 INFO action=command details={"command": "xsh -set: 1.txt", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:22:44,637 INFO action=command details={"command": "xsh -set 1.txt", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:23:04,230 INFO action=command details={"command": "xsh -v 1.txt", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:23:36,394 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:26:08,108 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:26:12,507 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:26:17,603 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:26:28,748 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:26:49,656 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:48:18,541 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-14 00:48:21,936 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:48:36,310 INFO action=command details={"command": "чыр", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:48:36,315 ERROR action=command.error details={"command": "чыр", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: чыр"}
+2026-11-14 00:48:37,669 INFO action=command details={"command": "xsh", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:48:53,166 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:48:56,228 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:48:56,228 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:48:58,619 INFO action=explorer.return_to_console details={"path": "C:\\XSH CLI Terminal"}
+2026-11-14 00:49:33,313 INFO action=command details={"command": "xsh -v", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:49:33,313 ERROR action=command.error details={"command": "xsh -v", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: history requires an element name"}
+2026-11-14 00:49:38,920 INFO action=command details={"command": "xsh -v 1.txt", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:49:52,958 INFO action=command details={"command": "write -ow 1.txt <content redacted>", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:49:55,255 INFO action=command details={"command": "xsh -v 1.txt", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:50:07,852 INFO action=command details={"command": "xsh -set: 1.txt", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 00:51:37,467 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:05:08,565 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:05:18,020 INFO action=command details={"command": "1.txt -del", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:05:18,020 ERROR action=command.error details={"command": "1.txt -del", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: 1.txt"}
+2026-11-14 01:05:31,651 INFO action=command details={"command": "xsh -del 1.txt", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:05:35,505 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:06:12,651 INFO action=command details={"command": "xsh -a", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:06:18,122 INFO action=command details={"command": "xsh -a xmd.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:06:18,123 ERROR action=command.error details={"command": "xsh -a xmd.py", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: directory not found: C:\\XSH CLI Terminal\\xmd.py"}
+2026-11-14 01:06:36,940 INFO action=command details={"command": "xsh -a __pycache__", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:06:42,616 INFO action=command details={"command": "xsh -a xmd.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:06:42,617 ERROR action=command.error details={"command": "xsh -a xmd.py", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: directory not found: C:\\XSH CLI Terminal\\xmd.py"}
+2026-11-14 01:06:49,393 INFO action=command details={"command": "xsh -a^ xmd.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:06:49,394 ERROR action=command.error details={"command": "xsh -a^ xmd.py", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown attribute: -a^"}
+2026-11-14 01:06:53,809 INFO action=command details={"command": "xsh -a: xmd.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:06:53,810 ERROR action=command.error details={"command": "xsh -a: xmd.py", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown attribute: -a:"}
+2026-11-14 01:06:57,810 INFO action=command details={"command": "xsh -a xmd.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:06:57,811 ERROR action=command.error details={"command": "xsh -a xmd.py", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: directory not found: C:\\XSH CLI Terminal\\xmd.py"}
+2026-11-14 01:07:01,385 INFO action=command details={"command": "xsh xmd.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:07:01,385 ERROR action=command.error details={"command": "xsh xmd.py", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: directory not found: C:\\XSH CLI Terminal\\xmd.py"}
+2026-11-14 01:07:09,613 INFO action=command details={"command": "xmd.py -v", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:07:09,613 ERROR action=command.error details={"command": "xmd.py -v", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: xmd.py"}
+2026-11-14 01:07:19,240 INFO action=command details={"command": "xsh -v xmd.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:09:07,145 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:09:13,216 INFO action=command details={"command": "xmd_diagnostics.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:09:13,216 ERROR action=command.error details={"command": "xmd_diagnostics.py", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: xmd_diagnostics.py"}
+2026-11-14 01:09:20,087 INFO action=command details={"command": "xmd_diagnostics.py -b", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:09:20,088 ERROR action=command.error details={"command": "xmd_diagnostics.py -b", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: xmd_diagnostics.py"}
+2026-11-14 01:09:23,273 INFO action=command details={"command": "xmd_diagnostics.py -boot", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:09:23,273 ERROR action=command.error details={"command": "xmd_diagnostics.py -boot", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: xmd_diagnostics.py"}
+2026-11-14 01:09:39,108 INFO action=command details={"command": "xsh -b xmd_diagnostics.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:09:45,099 INFO action=command details={"command": "xsh -b xmd_explorer.py", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-14 01:16:58,608 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 01:54:25,742 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 01:54:25,960 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 01:54:31,438 INFO action=command details={"command": "hello", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 01:54:31,438 ERROR action=command.error details={"command": "hello", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: hello"}
+2026-11-15 01:54:34,323 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 01:58:30,468 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:15,880 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 02:39:16,767 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:18,130 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:18,168 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:18,258 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:19,936 INFO action=command details={"command": "pwd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:20,957 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:20,959 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:20,974 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:22,637 INFO action=command details={"command": "explorer", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:22,638 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:39:23,558 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 02:40:00,409 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 02:40:00,546 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:40:00,826 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 02:40:33,564 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 02:40:33,693 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:40:34,751 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 02:40:34,752 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:40:34,764 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 02:40:35,772 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 02:40:36,542 INFO action=command details={"command": "pwd", "cwd": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 02:40:37,525 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 02:40:37,526 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 02:40:37,532 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 02:40:39,250 INFO action=command details={"command": "explorer", "cwd": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 02:40:39,252 INFO action=explorer.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 02:40:40,152 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 04:38:22,867 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 04:38:30,237 INFO action=command details={"command": "explorer", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:38:30,237 ERROR action=command.error details={"command": "explorer", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: explorer"}
+2026-11-15 04:38:30,237 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:38:30,238 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:38:30,254 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:38:30,364 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:41:01,452 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 04:41:26,916 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:41:34,679 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:41:34,680 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:41:34,696 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:43:19,274 INFO action=command details={"command": "xwd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:43:19,275 ERROR action=command.error details={"command": "xwd", "cwd": "C:\\XSH CLI Terminal", "message": "xsh: unknown command: xwd"}
+2026-11-15 04:43:21,263 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:43:21,264 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:43:21,272 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:44:33,262 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-15 04:44:40,239 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:45:16,599 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:45:35,115 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:46:50,213 INFO action=commander.cwd details={"path": "C:\\XQuick"}
+2026-11-15 04:46:58,583 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:47:07,012 INFO action=commander.cwd details={"path": "C:\\Intel"}
+2026-11-15 04:47:10,480 INFO action=commander.cwd details={"path": "C:\\quickshell"}
+2026-11-15 04:47:15,791 INFO action=commander.cwd details={"path": "C:\\quickshell\\aaa"}
+2026-11-15 04:47:18,452 INFO action=commander.cwd details={"path": "C:\\quickshell\\aaa"}
+2026-11-15 04:47:18,621 INFO action=commander.cwd details={"path": "C:\\quickshell\\aaa"}
+2026-11-15 04:47:22,301 INFO action=commander.cwd details={"path": "C:\\quickshell"}
+2026-11-15 04:47:23,052 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-15 04:47:41,837 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 04:47:45,097 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:47:45,099 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:47:45,110 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:47:49,163 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\__pycache__"}
+2026-11-15 04:47:49,718 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:47:49,956 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-15 04:47:59,775 INFO action=commander.cwd details={"path": "C:\\Windows"}
+2026-11-15 04:48:04,017 INFO action=commander.cwd details={"path": "C:\\Windows\\Downloaded Program Files"}
+2026-11-15 04:48:05,861 INFO action=commander.cwd details={"path": "C:\\Windows"}
+2026-11-15 04:48:08,978 INFO action=commander.cwd details={"path": "C:\\Windows\\LanguageOverlayCache"}
+2026-11-15 04:48:09,945 INFO action=commander.cwd details={"path": "C:\\Windows"}
+2026-11-15 04:48:10,404 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-15 04:48:17,930 INFO action=commander.cwd details={"path": "C:\\xion"}
+2026-11-15 04:48:27,349 INFO action=commander.cwd details={"path": "C:\\xion\\xion"}
+2026-11-15 04:48:29,000 INFO action=commander.cwd details={"path": "C:\\xion"}
+2026-11-15 04:48:30,986 INFO action=commander.cwd details={"path": "C:\\xion\\builds"}
+2026-11-15 04:48:32,334 INFO action=commander.cwd details={"path": "C:\\xion\\builds\\v3"}
+2026-11-15 04:48:58,110 INFO action=commander.cwd details={"path": "C:\\xion\\builds\\v3"}
+2026-11-15 04:49:53,095 INFO action=settings.change details={"key": "chcp", "value": ""}
+2026-11-15 04:49:57,328 INFO action=command details={"command": "quit", "cwd": "C:\\xion\\builds\\v3"}
+2026-11-15 04:49:57,335 INFO action=application.close details={"cwd": "C:\\xion\\builds\\v3"}
+2026-11-15 04:50:08,243 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 04:50:18,166 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:50:18,168 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:50:18,182 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:50:19,999 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-15 04:50:22,821 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:50:24,352 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 04:50:27,047 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data\\xmd"}
+2026-11-15 04:50:31,024 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 04:50:31,449 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:50:32,229 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-15 04:50:34,966 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 04:50:48,039 INFO action=command details={"command": "setting", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 04:50:54,858 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:03:53,172 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 05:04:07,897 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:04:07,897 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:04:07,898 INFO action=command details={"command": "foo", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:04:07,898 ERROR action=command.error details={"command": "foo", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: foo"}
+2026-11-15 05:04:07,925 INFO action=command details={"command": "xmd", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:07,928 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,195 INFO action=commander.open details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,264 INFO action=command details={"command": "add /f a.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,265 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,348 INFO action=command details={"command": "write -ow a.txt <content redacted>", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,349 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,409 INFO action=command details={"command": "read a.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,412 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,469 INFO action=command details={"command": "pwd", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,470 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,520 INFO action=command details={"command": "add /d sub", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,521 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,572 INFO action=command details={"command": "cd sub", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,573 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406\\sub"}
+2026-11-15 05:04:09,585 INFO action=command details={"command": "back", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406\\sub"}
+2026-11-15 05:04:09,585 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,635 INFO action=command details={"command": "xsh -l", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,762 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,812 INFO action=command details={"command": "help", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,813 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,872 INFO action=command details={"command": "bogus", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,872 ERROR action=command.error details={"command": "bogus", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406", "message": "xmd: unknown command: bogus"}
+2026-11-15 05:04:09,873 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,922 INFO action=command details={"command": "ver", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,923 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,974 INFO action=command details={"command": "clear", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:09,975 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:10,024 INFO action=command details={"command": "about", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:10,741 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:10,785 INFO action=command details={"command": "setting", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:10,914 INFO action=command details={"command": "xmd", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:10,914 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:10,943 INFO action=commander.open details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:10,957 INFO action=command details={"command": "exit", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpm_4wh406"}
+2026-11-15 05:04:11,425 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261115-050411-072722-15048.txt
+TypeError: invalid argument to sipBadCatcherResult()
+
+2026-11-15 05:04:28,611 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 05:04:28,915 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:04:28,915 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:04:28,915 INFO action=command details={"command": "foo", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:04:28,915 ERROR action=command.error details={"command": "foo", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: foo"}
+2026-11-15 05:04:28,919 INFO action=command details={"command": "xmd", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:28,921 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:28,979 INFO action=commander.open details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,036 INFO action=command details={"command": "add /f a.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,038 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,169 INFO action=command details={"command": "write -ow a.txt <content redacted>", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,171 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,304 INFO action=command details={"command": "read a.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,307 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,360 INFO action=command details={"command": "pwd", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,361 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,409 INFO action=command details={"command": "add /d sub", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,411 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,461 INFO action=command details={"command": "cd sub", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,462 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg\\sub"}
+2026-11-15 05:04:29,470 INFO action=command details={"command": "back", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg\\sub"}
+2026-11-15 05:04:29,470 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,520 INFO action=command details={"command": "xsh -l", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,521 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,570 INFO action=command details={"command": "help", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,571 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,636 INFO action=command details={"command": "bogus", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,637 ERROR action=command.error details={"command": "bogus", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg", "message": "xmd: unknown command: bogus"}
+2026-11-15 05:04:29,637 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,684 INFO action=command details={"command": "ver", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,685 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,732 INFO action=command details={"command": "clear", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,733 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,780 INFO action=command details={"command": "about", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,797 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,848 INFO action=command details={"command": "setting", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,873 INFO action=command details={"command": "xmd", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,875 INFO action=commander.cwd details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,909 INFO action=commander.open details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,930 INFO action=command details={"command": "exit", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmp5p1hf6eg"}
+2026-11-15 05:04:29,964 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261115-050429-930816-8712.txt
+TypeError: invalid argument to sipBadCatcherResult()
+
+2026-11-15 05:10:08,305 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 05:10:24,176 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:17:45,558 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:17:45,873 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 05:17:46,876 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 05:18:29,924 INFO action=command details={"command": "exit", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:18:29,924 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:18:34,531 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 05:18:41,784 INFO action=command details={"command": "about", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:18:49,674 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:18:53,489 INFO action=command details={"command": "-ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:18:53,489 ERROR action=command.error details={"command": "-ver", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: -ver"}
+2026-11-15 05:18:55,949 INFO action=command details={"command": "ver -v", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:18:55,949 ERROR action=command.error details={"command": "ver -v", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: ver does not accept attributes or arguments"}
+2026-11-15 05:19:00,924 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:19:08,739 INFO action=command details={"command": "version", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:19:14,652 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:29:38,144 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 05:42:49,325 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 05:42:58,481 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:42:58,484 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 05:42:58,563 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 05:43:14,299 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:43:42,647 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 05:57:24,285 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 06:01:59,757 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 06:02:09,121 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 06:04:45,112 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 06:07:47,417 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 06:26:15,392 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 06:26:15,395 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 06:26:19,449 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 06:26:23,871 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 06:26:23,873 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 06:26:23,885 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 06:26:55,598 INFO action=command details={"command": "readme", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 06:26:55,600 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 06:27:38,315 INFO action=command details={"command": "setting", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 06:27:42,013 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-15 06:27:42,014 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 06:27:42,024 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 06:27:45,748 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\__pycache__"}
+2026-11-15 06:27:46,280 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 06:27:46,756 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-15 06:27:47,917 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 06:27:59,674 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 06:28:04,033 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data\\cli"}
+2026-11-15 06:28:04,592 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 06:28:05,408 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data\\xmd"}
+2026-11-15 06:28:09,249 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data\\xmd\\crash_reports"}
+2026-11-15 06:28:21,198 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data\\xmd"}
+2026-11-15 06:28:21,716 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\data"}
+2026-11-15 06:28:22,647 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-15 06:28:25,975 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:31:26,706 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:31:26,707 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:32:17,420 INFO action=command details={"command": "add -s readme.xmdf", "cwd": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:32:17,518 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:32:42,064 INFO action=command details={"command": "add -move C:\\XSH CLI Terminal\\cache\\readme.xmdf C:\\XSH CLI Terminal\\readme.xmdf", "cwd": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:32:42,064 ERROR action=command.error details={"command": "add -move C:\\XSH CLI Terminal\\cache\\readme.xmdf C:\\XSH CLI Terminal\\readme.xmdf", "cwd": "C:\\XSH CLI Terminal\\cache", "message": "add: unexpected argument for -move; quote paths containing spaces"}
+2026-11-15 06:32:42,066 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:33:09,363 INFO action=command details={"command": "add -move C:\\XSH CLI Terminal\\cache\\readme.xmdf C:\\XSH CLI Terminal\\readme.xmdf", "cwd": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:33:09,363 ERROR action=command.error details={"command": "add -move C:\\XSH CLI Terminal\\cache\\readme.xmdf C:\\XSH CLI Terminal\\readme.xmdf", "cwd": "C:\\XSH CLI Terminal\\cache", "message": "add: unexpected argument for -move; quote paths containing spaces"}
+2026-11-15 06:33:09,365 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 06:36:59,741 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal\\cache"}
+2026-11-15 23:47:41,082 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-15 23:47:41,149 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-16 00:03:59,756 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-16 01:33:53,418 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-16 01:34:02,989 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-16 01:34:09,370 INFO action=command details={"command": "setting", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-16 01:34:12,075 INFO action=settings.change details={"key": "size", "value": 7}
+2026-11-16 01:34:16,014 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-16 01:34:16,016 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-16 01:34:16,102 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-16 01:34:44,325 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-16 01:34:44,529 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-16 01:34:46,540 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-16 01:34:49,534 INFO action=commander.cwd details={"path": "C:\\XMD_Comander"}
+2026-11-16 01:36:13,847 INFO action=command details={"command": "xsh -boot commander.py", "cwd": "C:\\XMD_Comander"}
+2026-11-16 01:36:14,042 INFO action=commander.cwd details={"path": "C:\\XMD_Comander"}
+2026-11-16 01:36:46,073 INFO action=command details={"command": "exit", "cwd": "C:\\XMD_Comander"}
+2026-11-16 01:36:46,089 INFO action=application.close details={"cwd": "C:\\XMD_Comander"}
+2026-11-29 05:37:33,452 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:37:39,929 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:38:51,941 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:39:05,106 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:41:10,963 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:46:10,141 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:46:10,341 INFO action=command details={"command": "-cmd -b", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:10,341 INFO action=command details={"command": "-pwrshll -boot", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:10,341 INFO action=command details={"command": "-xion", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:10,341 ERROR action=command.error details={"command": "-xion", "cwd": "C:\\XSH CLI Terminal", "message": "Usage: -xion -x | -b | -boot"}
+2026-11-29 05:46:10,341 INFO action=command details={"command": "-cmd -bad", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:10,342 ERROR action=command.error details={"command": "-cmd -bad", "cwd": "C:\\XSH CLI Terminal", "message": "Usage: -cmd -x | -b | -boot"}
+2026-11-29 05:46:10,342 INFO action=command details={"command": "-cmd -x", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:10,364 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:16,514 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-054616-231185-4604.txt
+Traceback (most recent call last):
+  File "<stdin>", line 45, in <module>
+  File "C:\XSH CLI Terminal\xmd.py", line 1042, in _show_directory_picker
+    item=_xsh.QListWidgetItem(name)
+         ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module '_xsh_recovered' has no attribute 'QListWidgetItem'
+
+2026-11-29 05:46:47,592 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:46:47,623 INFO action=command details={"command": "-cmd -b", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:47,624 INFO action=command details={"command": "-pwrshll -boot", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:47,624 INFO action=command details={"command": "-xion", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:47,624 ERROR action=command.error details={"command": "-xion", "cwd": "C:\\XSH CLI Terminal", "message": "Usage: -xion -x | -b | -boot"}
+2026-11-29 05:46:47,624 INFO action=command details={"command": "-cmd -bad", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:47,624 ERROR action=command.error details={"command": "-cmd -bad", "cwd": "C:\\XSH CLI Terminal", "message": "Usage: -cmd -x | -b | -boot"}
+2026-11-29 05:46:47,625 INFO action=command details={"command": "-cmd -x", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:47,625 INFO action=command details={"command": "xsh -l", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 05:46:48,158 INFO action=directory.cursor_select details={"path": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpomnhyq56\\root\\Beta"}
+2026-11-29 05:46:49,467 INFO action=application.close details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\tmpomnhyq56\\root\\Beta"}
+2026-11-29 05:47:12,875 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:47:13,676 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-054713-583344-4356.txt
+Traceback (most recent call last):
+  File "<stdin>", line 31, in <module>
+  File "<stdin>", line 18, in exercise
+  File "C:\XSH CLI Terminal\xmd.py", line 638, in _launch_external_shell
+    out.write([(f"[{shell}] interactive session started; type exit to return to XMD.", "dim")])
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<stdin>", line 10, in write
+  File "<stdin>", line 10, in <genexpr>
+  File "<stdin>", line 10, in <genexpr>
+ValueError: too many values to unpack (expected 2)
+
+2026-11-29 05:47:26,048 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:47:26,375 INFO action=external.launch details={"cwd": "C:\\", "mode": "embedded", "shell": "CMD"}
+2026-11-29 05:47:26,920 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-054726-881129-11212.txt
+Traceback (most recent call last):
+  File "<stdin>", line 32, in <module>
+  File "<stdin>", line 23, in exercise
+ValueError: write to closed file
+
+2026-11-29 05:47:58,607 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:47:58,951 INFO action=external.launch details={"cwd": "C:\\", "mode": "embedded", "shell": "CMD"}
+2026-11-29 05:47:59,610 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-054759-560698-5788.txt
+Traceback (most recent call last):
+  File "<stdin>", line 19, in <module>
+ValueError: write to closed file
+
+2026-11-29 05:49:14,765 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:49:15,065 INFO action=external.launch details={"cwd": "C:\\", "mode": "embedded", "shell": "CMD"}
+2026-11-29 05:49:17,074 INFO action=application.close details={"cwd": "C:\\"}
+2026-11-29 05:49:36,816 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:49:37,198 INFO action=external.launch details={"cwd": "C:\\", "mode": "embedded", "shell": "CMD"}
+2026-11-29 05:49:38,409 INFO action=application.close details={"cwd": "C:\\"}
+2026-11-29 05:49:38,914 INFO action=external.launch details={"cwd": "C:\\", "mode": "embedded", "shell": "PowerShell"}
+2026-11-29 05:49:52,195 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-054952-117051-2820.txt
+Traceback (most recent call last):
+  File "<stdin>", line 34, in <module>
+  File "<stdin>", line 26, in exercise
+AssertionError: ('PowerShell', None, '[PowerShell] interactive session started; type exit to return to XMD.')
+
+2026-11-29 05:52:34,666 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:52:34,932 INFO action=external.launch details={"cwd": "C:\\", "mode": "embedded", "shell": "PowerShell"}
+2026-11-29 05:52:36,836 INFO action=application.close details={"cwd": "C:\\"}
+2026-11-29 05:53:49,154 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:53:49,742 INFO action=external.launch details={"cwd": "C:\\", "mode": "embedded", "shell": "XionShell"}
+2026-11-29 05:54:10,848 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-055410-805380-1284.txt
+Traceback (most recent call last):
+  File "<stdin>", line 30, in <module>
+  File "<stdin>", line 21, in wait_for
+AssertionError: ('Да(Y)', False, 'Active code page: 65001\n┌─\n───────────────────────────────── Система ──────────────────────────────────┐\n│ Добро пожаловать в \nXion\n! Для продолжения выберете аккаунт и войдите в \n      \n│\n\n│\n систему.\n                                                                   \n │\n\n└─────────────────────────────────────────────────────────────────────────────┘\n\n───────────────────────╔═╗╔═╗──────────────────╔═══╗╔═══╗──────────────────────\n\n──\n───────────────────────╚╗╚╝╔╝──────────────────║╔═╗║║╔═╗║──────────────────────\n──\n────────────────────────╚╗╔╝╔╦══╦══╗────────╔╗╔╬╝╔╝║║║║║║──────────────────────\n──\n────────────────────────╔╝╚╗╠╣╔╗║╔╗║────────║╚╝╠╗╚╗║║║║║║──────────────────────\n──\n───────────────────────╔╝╔╗╚╣║╚╝║║║║────────╚╗╔╣╚═╝╠╣╚═╝║──────────────────────\n──\n───────────────────────╚═╝╚═╩╩══╩╝╚╝─────────╚╝╚═══╩╩═══╝──────────────────────\n──\n\nАккаунт                                                                     \n\nПрава\n-------                                                                    \n------\nadmin                                                                      \n%root%\nclient                                                                     \n\n%user%\n\nВыберете аккаунт>    \n────────────────── \n-Уведомление от оболочки- ──────────────────\n\nВы вошли как пользователь с стандартными правами. Некоторые \n\nфункции будут недоступны. Для их активации произведите \nавторизацию как админ с правами %root%!\n───────────────────────────────────────────────────────────────\n\n\n\n┌─────────────────┐\n\n│ debug_mode v3.0 │\n\n└─────────────────┘\n┌─────────────────────────────────────────────────────────────┐\n\n│ Xion by Usersoft Inc. 2023-2025. Version \nv3.0\n commands for  │\n│\n begin: \n--list; \n--coms\n; \n--ver\n; \n--ver .stat\n                   │\n\n└─────────────────────────────────────────────────────────────┘\n$\n--\nv3.\n0\n$\n┌─\n Xion ──────────────────────────────────────────┐\n│ \nВы действительно хотите покинуть оболочку XION?\n │\n└─────────────────────────────────────────────────┘\nДа\n(Y) или Нет(N)? --')
+
+2026-11-29 05:55:07,550 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 05:55:07,726 INFO action=external.launch details={"cwd": "C:\\", "mode": "embedded", "shell": "XionShell"}
+2026-11-29 05:55:27,681 INFO action=application.close details={"cwd": "C:\\"}
+2026-11-29 06:15:15,161 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:15:18,728 INFO action=command details={"command": "dir", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:15:18,729 ERROR action=command.error details={"command": "dir", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: dir"}
+2026-11-29 06:15:22,224 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:15:31,885 INFO action=command details={"command": "cmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:15:31,886 ERROR action=command.error details={"command": "cmd", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: cmd"}
+2026-11-29 06:15:37,484 INFO action=command details={"command": "-cmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:15:37,484 ERROR action=command.error details={"command": "-cmd", "cwd": "C:\\XSH CLI Terminal", "message": "Usage: -cmd -x | -b | -boot"}
+2026-11-29 06:15:40,022 INFO action=command details={"command": "-cmd x", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:15:40,023 ERROR action=command.error details={"command": "-cmd x", "cwd": "C:\\XSH CLI Terminal", "message": "Usage: -cmd -x | -b | -boot"}
+2026-11-29 06:15:42,563 INFO action=command details={"command": "dir", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:15:42,563 ERROR action=command.error details={"command": "dir", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: dir"}
+2026-11-29 06:15:50,588 INFO action=command details={"command": "-xmd -b", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:15:50,588 ERROR action=command.error details={"command": "-xmd -b", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: -xmd"}
+2026-11-29 06:15:53,418 INFO action=command details={"command": "-cmd -b", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:15:53,438 INFO action=external.launch details={"cwd": "C:\\XSH CLI Terminal", "mode": "separate", "shell": "CMD"}
+2026-11-29 06:16:01,237 INFO action=command details={"command": "title", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:16:01,238 ERROR action=command.error details={"command": "title", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: title"}
+2026-11-29 06:16:02,280 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:16:13,010 INFO action=command details={"command": "-cmd -x", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:16:13,028 INFO action=external.launch details={"cwd": "C:\\XSH CLI Terminal", "mode": "embedded", "shell": "CMD"}
+2026-11-29 06:16:29,044 INFO action=command details={"command": "cls", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:16:32,825 INFO action=command details={"command": "setting", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:16:34,678 INFO action=settings.change details={"key": "cursor_directory_navigation", "value": true}
+2026-11-29 06:16:40,324 INFO action=directory.cursor_select details={"path": "C:\\XSH CLI Terminal\\xion_data"}
+2026-11-29 06:16:45,909 INFO action=directory.cursor_select details={"path": "C:\\XSH CLI Terminal\\xion_data\\resourceShell"}
+2026-11-29 06:16:49,691 INFO action=command details={"command": "exit", "cwd": "C:\\XSH CLI Terminal\\xion_data\\resourceShell"}
+2026-11-29 06:16:49,706 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal\\xion_data\\resourceShell"}
+2026-11-29 06:16:55,821 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:17:04,066 INFO action=command details={"command": "-pwrshll", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:04,066 ERROR action=command.error details={"command": "-pwrshll", "cwd": "C:\\XSH CLI Terminal", "message": "Usage: -pwrshll -x | -b | -boot"}
+2026-11-29 06:17:06,823 INFO action=command details={"command": "-pwrshll -x", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:06,856 INFO action=external.launch details={"cwd": "C:\\XSH CLI Terminal", "mode": "embedded", "shell": "PowerShell"}
+2026-11-29 06:17:20,420 INFO action=command details={"command": "xmd", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:20,450 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:20,565 INFO action=commander.open details={"path": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:23,174 INFO action=commander.cwd details={"path": "C:\\"}
+2026-11-29 06:17:25,156 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:17:25,282 INFO action=command details={"command": "version", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:25,283 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:25,283 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:25,285 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "CMD"}
+2026-11-29 06:17:25,285 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "PowerShell"}
+2026-11-29 06:17:25,285 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "XionShell"}
+2026-11-29 06:17:25,289 INFO action=command details={"command": "xsh", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v"}
+2026-11-29 06:17:25,292 INFO action=command details={"command": "xsh -l", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v"}
+2026-11-29 06:17:25,294 INFO action=command details={"command": "xsh -a", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v"}
+2026-11-29 06:17:25,295 INFO action=command details={"command": "xsh -set alpha.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v"}
+2026-11-29 06:17:25,296 INFO action=command details={"command": "xsh -v alpha.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v"}
+2026-11-29 06:17:25,296 INFO action=command details={"command": "xsh -boot sub", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v"}
+2026-11-29 06:17:25,297 INFO action=command details={"command": "xsh -del to-delete.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v\\sub"}
+2026-11-29 06:17:25,297 ERROR action=command.error details={"command": "xsh -del to-delete.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v\\sub", "message": "xsh: element not found: to-delete.txt"}
+2026-11-29 06:17:25,298 INFO action=command details={"command": "xsh -unknown", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v\\sub"}
+2026-11-29 06:17:25,298 ERROR action=command.error details={"command": "xsh -unknown", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-nybf9d1v\\sub", "message": "xsh: unknown attribute: -unknown"}
+2026-11-29 06:17:25,303 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-061725-300468-13704.txt
+Traceback (most recent call last):
+  File "<stdin>", line 102, in <module>
+AssertionError
+
+2026-11-29 06:17:26,235 INFO action=commander.cwd details={"path": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:43,997 INFO action=command details={"command": "-xion -x", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:17:44,006 INFO action=external.launch details={"cwd": "C:\\XSH CLI Terminal", "mode": "embedded", "shell": "XionShell"}
+2026-11-29 06:18:05,680 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:18:06,004 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:18:45,251 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:18:45,565 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:19:05,775 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:19:05,897 INFO action=command details={"command": "version", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:19:05,897 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:19:05,897 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:19:05,899 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "CMD"}
+2026-11-29 06:19:05,900 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "PowerShell"}
+2026-11-29 06:19:05,902 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "XionShell"}
+2026-11-29 06:19:05,908 INFO action=command details={"command": "xsh", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59"}
+2026-11-29 06:19:05,909 INFO action=command details={"command": "xsh -l", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59"}
+2026-11-29 06:19:05,910 INFO action=command details={"command": "xsh -a", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59"}
+2026-11-29 06:19:05,910 INFO action=command details={"command": "xsh -set alpha.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59"}
+2026-11-29 06:19:05,911 INFO action=command details={"command": "xsh -v alpha.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59"}
+2026-11-29 06:19:05,912 INFO action=command details={"command": "xsh -boot sub", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59"}
+2026-11-29 06:19:05,912 INFO action=command details={"command": "xsh -del to-delete.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59\\sub"}
+2026-11-29 06:19:05,913 ERROR action=command.error details={"command": "xsh -del to-delete.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59\\sub", "message": "xsh: element not found: to-delete.txt"}
+2026-11-29 06:19:05,913 INFO action=command details={"command": "xsh -unknown", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59\\sub"}
+2026-11-29 06:19:05,913 ERROR action=command.error details={"command": "xsh -unknown", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-xxfb8a59\\sub", "message": "xsh: unknown attribute: -unknown"}
+2026-11-29 06:19:05,917 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-061905-915356-12620.txt
+Traceback (most recent call last):
+  File "<stdin>", line 100, in <module>
+AssertionError
+
+2026-11-29 06:19:16,057 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:20:13,865 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:20:14,016 INFO action=command details={"command": "version", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:20:14,020 INFO action=command details={"command": "ver", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:20:14,023 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:20:14,031 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "CMD"}
+2026-11-29 06:20:14,031 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "PowerShell"}
+2026-11-29 06:20:14,032 INFO action=external.launch details={"cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp", "mode": "separate", "shell": "XionShell"}
+2026-11-29 06:20:14,042 INFO action=command details={"command": "xsh", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1"}
+2026-11-29 06:20:14,043 INFO action=command details={"command": "xsh -l", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1"}
+2026-11-29 06:20:14,044 INFO action=command details={"command": "xsh -a", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1"}
+2026-11-29 06:20:14,045 INFO action=command details={"command": "xsh -set alpha.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1"}
+2026-11-29 06:20:14,045 INFO action=command details={"command": "xsh -v alpha.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1"}
+2026-11-29 06:20:14,046 INFO action=command details={"command": "xsh -del to-delete.txt", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1"}
+2026-11-29 06:20:14,047 INFO action=command details={"command": "xsh -unknown", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1"}
+2026-11-29 06:20:14,047 ERROR action=command.error details={"command": "xsh -unknown", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1", "message": "xsh: unknown attribute: -unknown"}
+2026-11-29 06:20:14,048 INFO action=command details={"command": "xsh -boot sub", "cwd": "C:\\Users\\Candy\\AppData\\Local\\Temp\\xmd-xsh-d6ro7qj1"}
+2026-11-29 06:20:14,287 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:32:06,782 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:36:40,128 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:49:58,175 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:49:58,444 INFO action=command details={"command": "xion", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:49:58,444 INFO action=external.launch details={"cwd": "C:\\XSH CLI Terminal", "mode": "separate", "shell": "XionShell"}
+2026-11-29 06:49:58,445 INFO action=command details={"command": "xion -x", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:49:58,445 ERROR action=command.error details={"command": "xion -x", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: xion does not accept attributes or arguments"}
+2026-11-29 06:49:58,445 INFO action=command details={"command": "xion -b", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:49:58,445 ERROR action=command.error details={"command": "xion -b", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: xion does not accept attributes or arguments"}
+2026-11-29 06:49:58,445 INFO action=command details={"command": "xion -boot", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:49:58,445 ERROR action=command.error details={"command": "xion -boot", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: xion does not accept attributes or arguments"}
+2026-11-29 06:49:58,445 INFO action=command details={"command": "xion extra", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:49:58,446 ERROR action=command.error details={"command": "xion extra", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: xion does not accept attributes or arguments"}
+2026-11-29 06:49:58,446 INFO action=command details={"command": "-xion", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:49:58,446 ERROR action=command.error details={"command": "-xion", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: -xion"}
+2026-11-29 06:49:58,446 INFO action=command details={"command": "-xion -b", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:49:58,446 ERROR action=command.error details={"command": "-xion -b", "cwd": "C:\\XSH CLI Terminal", "message": "xmd: unknown command: -xion"}
+2026-11-29 06:49:58,446 INFO action=command details={"command": "help", "cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 06:57:43,833 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 06:57:55,147 INFO action=settings.change details={"key": "size", "value": 1}
+2026-11-29 06:58:14,182 INFO action=settings.change details={"key": "size", "value": 2}
+2026-11-29 06:58:19,586 INFO action=settings.change details={"key": "size", "value": 1}
+2026-11-29 06:58:25,063 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 07:28:37,505 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 07:28:42,645 INFO action=settings.change details={"key": "size", "value": 3}
+2026-11-29 07:28:45,108 INFO action=settings.change details={"key": "size", "value": 2}
+2026-11-29 07:28:48,570 INFO action=settings.change details={"key": "size", "value": 1}
+2026-11-29 07:28:50,438 INFO action=settings.change details={"key": "size", "value": 0}
+2026-11-29 07:28:54,723 INFO action=settings.change details={"key": "size", "value": 1}
+2026-11-29 07:28:59,199 INFO action=settings.change details={"key": "size", "value": 3}
+2026-11-29 07:29:01,674 INFO action=settings.change details={"key": "size", "value": 2}
+2026-11-29 07:29:05,073 INFO action=application.close details={"cwd": "C:\\XSH CLI Terminal"}
+2026-11-29 07:32:17,211 INFO application.start app_dir='C:\\XSH CLI Terminal'
+2026-11-29 07:32:17,278 CRITICAL crash source=main thread report=C:\XSH CLI Terminal\data\xmd\crash_reports\crash-20261129-073217-236362-13212.txt
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    target=xmd._PanelOutput(80); xmd._validated_run(SimpleNamespace(builtins={}),command,target); text=' '.join(row[0] for rows in target.lines for row in rows); assert 'does not accept attributes or arguments' in text, (command,text); checks.append(command)
+                                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('xion -x', 'xmd: unknown command: xion')
+
+2026-11-29 07:32:29,637 INFO application.start app_dir='C:\\XSH CLI Terminal'
