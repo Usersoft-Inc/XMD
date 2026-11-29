@@ -30,7 +30,7 @@ FROZEN = getattr(sys, "frozen", False)
 # In a --onefile build __file__ lives in a temporary _MEI folder that is deleted on exit.
 APP_DIR = os.path.dirname(sys.executable if FROZEN else os.path.abspath(__file__))
 BUNDLE_DIR = getattr(sys, "_MEIPASS", APP_DIR)
-APP_VERSION = "2.0"
+APP_VERSION = "2.1"
 xmd_diagnostics.configure(APP_DIR)
 DEBUG_MODE = True
 _payload_candidates = (os.path.join(BUNDLE_DIR, "main.recovered.pyc"),
